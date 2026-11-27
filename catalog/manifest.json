@@ -1,0 +1,237 @@
+{
+  "version": 1,
+  "entries": [
+    {
+      "id": "ode-to-joy",
+      "workId": "ode-to-joy",
+      "title": "Ode to Joy",
+      "artist": "Ludwig van Beethoven",
+      "aliases": [
+        "Beethoven",
+        "Symphony No. 9",
+        "An die Freude"
+      ],
+      "section": "Main theme",
+      "description": "Beethoven’s familiar theme with a steady, easy-to-follow rhythm.",
+      "provider": "Harpify",
+      "availability": "ready",
+      "theme": "lilac",
+      "level": "Beginner",
+      "asset": "/catalog/melodies/ode-to-joy.json",
+      "provenance": {
+        "source": "Symphony No. 9, Op. 125 (1824), fourth movement. https://imslp.org/wiki/Symphony_No.9_%28Beethoven%2C_Ludwig_van%29",
+        "workRights": "Public-domain composition (1824).",
+        "arrangementRights": "New melody transcription or composition authored for Harpify. Cleared for distribution and printable adaptation.",
+        "attribution": "Ludwig van Beethoven · Harpify arrangement",
+        "reviewed": true
+      }
+    },
+    {
+      "id": "twinkle",
+      "workId": "twinkle",
+      "title": "Twinkle, Twinkle, Little Star",
+      "artist": "Traditional French",
+      "aliases": [
+        "Twinkle Twinkle",
+        "Ah vous dirai-je maman",
+        "Alphabet song",
+        "Baa Baa Black Sheep"
+      ],
+      "section": "Full melody",
+      "description": "A gentle first song built from repeated notes and simple steps.",
+      "provider": "Harpify",
+      "availability": "ready",
+      "theme": "peach",
+      "level": "Beginner",
+      "asset": "/catalog/melodies/twinkle.json",
+      "provenance": {
+        "source": "Traditional French tune Ah! vous dirai-je, maman, also documented in Mozart K. 265. https://imslp.org/wiki/Ah%21_vous_diraije%2C_Maman_%28Mozart%2C_Wolfgang_Amadeus%29",
+        "workRights": "Public-domain traditional melody, published in the 18th century.",
+        "arrangementRights": "New melody transcription or composition authored for Harpify. Cleared for distribution and printable adaptation.",
+        "attribution": "Traditional French · Harpify arrangement",
+        "reviewed": true
+      }
+    },
+    {
+      "id": "frere-jacques",
+      "workId": "frere-jacques",
+      "title": "Frère Jacques",
+      "artist": "Traditional French",
+      "aliases": [
+        "Brother John",
+        "Are You Sleeping",
+        "Frere Jacques"
+      ],
+      "section": "Full round",
+      "description": "A familiar French round with a repeating four-part melody.",
+      "provider": "Harpify",
+      "availability": "ready",
+      "theme": "mint",
+      "level": "Beginner",
+      "asset": "/catalog/melodies/frere-jacques.json",
+      "provenance": {
+        "source": "Traditional French round Frère Jacques, documented in independently published historical versions.",
+        "workRights": "Public-domain traditional French round.",
+        "arrangementRights": "New melody transcription or composition authored for Harpify. Cleared for distribution and printable adaptation.",
+        "attribution": "Traditional French · Harpify arrangement",
+        "reviewed": true
+      }
+    },
+    {
+      "id": "mary",
+      "workId": "mary",
+      "title": "Mary Had a Little Lamb",
+      "artist": "Traditional American",
+      "aliases": [
+        "Mary Little Lamb",
+        "Mary’s Lamb"
+      ],
+      "section": "Full melody",
+      "description": "An easy nursery tune with a small range and a steady beat.",
+      "provider": "Harpify",
+      "availability": "ready",
+      "theme": "gold",
+      "level": "Beginner",
+      "asset": "/catalog/melodies/mary.json",
+      "provenance": {
+        "source": "Traditional American nursery melody associated with Mary’s Lamb (1830).",
+        "workRights": "Public-domain 19th-century nursery melody.",
+        "arrangementRights": "New melody transcription or composition authored for Harpify. Cleared for distribution and printable adaptation.",
+        "attribution": "Traditional American · Harpify arrangement",
+        "reviewed": true
+      }
+    },
+    {
+      "id": "morning-light",
+      "workId": "morning-light",
+      "title": "Morning Light",
+      "artist": "Harpify",
+      "aliases": [
+        "Original tune",
+        "Morning"
+      ],
+      "section": "Opening phrase",
+      "description": "A short original study with a little space between phrases.",
+      "provider": "Harpify",
+      "availability": "ready",
+      "theme": "blue",
+      "level": "Beginner",
+      "asset": "/catalog/melodies/morning-light.json",
+      "provenance": {
+        "source": "Original melody authored for Harpify.",
+        "workRights": "Original Harpify composition cleared for distribution and printing.",
+        "arrangementRights": "New melody transcription or composition authored for Harpify. Cleared for distribution and printable adaptation.",
+        "attribution": "Harpify · Harpify arrangement",
+        "reviewed": true
+      }
+    },
+    {
+      "id": "paper-waltz",
+      "workId": "paper-waltz",
+      "title": "Paper Waltz",
+      "artist": "Harpify",
+      "aliases": [
+        "Original tune",
+        "Waltz"
+      ],
+      "section": "Full melody",
+      "description": "An original three-beat tune with held notes and a light, rising second phrase.",
+      "provider": "Harpify",
+      "availability": "ready",
+      "theme": "rose",
+      "level": "Intermediate",
+      "asset": "/catalog/melodies/paper-waltz.json",
+      "provenance": {
+        "source": "Original melody authored for Harpify.",
+        "workRights": "Original Harpify composition cleared for distribution and printing.",
+        "arrangementRights": "New melody transcription or composition authored for Harpify. Cleared for distribution and printable adaptation.",
+        "attribution": "Harpify · Harpify arrangement",
+        "reviewed": true
+      }
+    },
+    {
+      "id": "beginners-luck-hook",
+      "workId": "beginners-luck",
+      "title": "Beginner’s Luck",
+      "artist": "King Gizzard & the Lizard Wizard",
+      "aliases": [
+        "King Gizzard and the Lizard Wizard",
+        "King Gizz",
+        "KGLW"
+      ],
+      "section": "Verse and chorus",
+      "provider": "Hooktheory",
+      "sourceUrl": "https://www.hooktheory.com/theorytab/view/king-gizzard-and-the-lizard-wizard/beginners-luck",
+      "availability": "external",
+      "description": "The verse is a narrower starting point for a single melody."
+    },
+    {
+      "id": "dirt-hook",
+      "workId": "dirt",
+      "title": "Dirt",
+      "artist": "King Gizzard & the Lizard Wizard",
+      "aliases": [
+        "King Gizzard and the Lizard Wizard",
+        "King Gizz",
+        "KGLW"
+      ],
+      "section": "Verse",
+      "provider": "Hooktheory",
+      "sourceUrl": "https://www.hooktheory.com/theorytab/view/king-gizzard-and-the-lizard-wizard/dirt",
+      "availability": "external",
+      "description": "TheoryTab lists an analyzed verse."
+    },
+    {
+      "id": "the-river-muse",
+      "workId": "the-river",
+      "title": "The River",
+      "artist": "King Gizzard & the Lizard Wizard",
+      "aliases": [
+        "King Gizzard and the Lizard Wizard",
+        "King Gizz",
+        "KGLW"
+      ],
+      "section": "Solo piano",
+      "provider": "MuseScore",
+      "sourceUrl": "https://musescore.com/user/11150986/scores/6253509",
+      "availability": "external",
+      "description": "This piano score may require selecting a voice or reducing chords."
+    },
+    {
+      "id": "apple-hook",
+      "workId": "apple",
+      "title": "Apple",
+      "artist": "Charli XCX",
+      "aliases": [],
+      "section": "Verse and chorus lead-out",
+      "provider": "Hooktheory",
+      "sourceUrl": "https://www.hooktheory.com/theorytab/view/charli-xcx/apple",
+      "availability": "external",
+      "description": "TheoryTab lists two sections with melody data."
+    },
+    {
+      "id": "apple-muse",
+      "workId": "apple",
+      "title": "Apple",
+      "artist": "Charli XCX",
+      "aliases": [],
+      "section": "Piano arrangement",
+      "provider": "MuseScore",
+      "sourceUrl": "https://musescore.com/user/90375058/scores/26471392",
+      "availability": "external",
+      "description": "Check which export formats and arrangements are available to your account."
+    },
+    {
+      "id": "360-hook",
+      "workId": "360",
+      "title": "360",
+      "artist": "Charli XCX",
+      "aliases": [],
+      "section": "Chorus and instrumental",
+      "provider": "Hooktheory",
+      "sourceUrl": "https://www.hooktheory.com/theorytab/view/charli-xcx/360",
+      "availability": "external",
+      "description": "Pick a section with the melody you want to hear on the harp."
+    }
+  ]
+}

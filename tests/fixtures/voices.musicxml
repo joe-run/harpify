@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE score-partwise PUBLIC "-//Recordare//DTD MusicXML 4.0 Partwise//EN" "http://www.musicxml.org/dtds/partwise.dtd">
+<score-partwise version="4.0">
+  <work><work-title>Two Voices Study</work-title></work>
+  <part-list><score-part id="P1"><part-name>Clarinet in B flat</part-name></score-part></part-list>
+  <part id="P1">
+    <measure number="0" implicit="yes">
+      <attributes>
+        <divisions>2</divisions><time><beats>4</beats><beat-type>4</beat-type></time>
+        <transpose><diatonic>-1</diatonic><chromatic>-2</chromatic></transpose>
+      </attributes>
+      <direction><sound tempo="120"/></direction>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>2</duration><tie type="start"/><voice>1</voice></note>
+      <backup><duration>2</duration></backup>
+      <note><rest/><duration>2</duration><voice>2</voice></note>
+    </measure>
+    <measure number="1">
+      <direction><sound tempo="90"/></direction>
+      <note><pitch><step>A</step><octave>4</octave></pitch><duration>4</duration><tie type="stop"/><voice>1</voice></note>
+      <note><rest/><duration>2</duration><voice>1</voice></note>
+      <note><pitch><step>B</step><octave>4</octave></pitch><duration>2</duration><voice>1</voice></note>
+      <backup><duration>8</duration></backup>
+      <note><pitch><step>E</step><octave>4</octave></pitch><duration>4</duration><voice>2</voice></note>
+      <note><chord/><pitch><step>G</step><octave>4</octave></pitch><duration>4</duration><voice>2</voice></note>
+      <forward><duration>4</duration></forward>
+      <barline location="right"><repeat direction="backward"/></barline>
+    </measure>
+  </part>
+</score-partwise>
